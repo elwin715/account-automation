@@ -1,0 +1,23 @@
+# WDB Account Automation - Python dependencies
+# Install with:  pip install -r requirements.txt
+# Requires Python 3.9+ (developed/tested on 3.12 / 3.13)
+#
+# Version numbers below are the minimums this project was verified against.
+# They are lower bounds (>=), so newer compatible releases are fine.
+
+# --- Back-office web client (login, report downloads) ---
+httpx>=0.28.1            # Async HTTP client
+beautifulsoup4>=4.14.3   # Parsing login page / captcha HTML
+pyotp>=2.9.0             # TOTP 2FA code generation
+
+# --- Google Sheets integration ---
+gspread>=6.2.1           # Google Sheets API wrapper
+google-auth>=2.55.1      # Service-account authentication (google.oauth2)
+
+# --- Data handling ---
+pandas>=2.3.3            # Reading / parsing report CSVs
+
+# --- Notifications & utilities ---
+requests>=2.32.5         # Telegram Bot API calls
+colorama>=0.4.6          # Console colour output (OTP helper)
+protobuf>=6.33.2         # Decoding Google Authenticator migration URLs
